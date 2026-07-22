@@ -1,0 +1,6 @@
+{
+  "name": "CrimeSense AI - Karnataka State Police Analytics Platform",
+  "description": "Intelligent Conversational AI & Crime Analytics Platform for Karnataka State Police (KSP) with Explainable AI, Network Graphs, Hotspot Mapping, and Predictive Intelligence.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
